@@ -18,6 +18,11 @@
       "dialFreq": 103.0
     },
     {
+      "name": "Gold Radio",
+      "url": "http://streams.radiobob.de/bob-queen/mp3-192/streams",
+      "dialFreq": 101.5
+    },
+    {
       "name": "Queen Radio",
       "url": "http://streams.radiobob.de/bob-queen/mp3-192/streams",
       "dialFreq": 100.0
