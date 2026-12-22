@@ -68,9 +68,6 @@
       "name": "1940s Radio",
       "url": "http://65.21.202.84:8693/stream",
       "dialFreq": 1430.0
-      "name": "ClassicFM",
-      "url": "https://media-ssl.musicradio.com/ClassicFM",
-      "fallbackUrl": "http://media-ice.musicradio.com/ClassicFM",
     },
     {
       "name": "Malvern Radio",
