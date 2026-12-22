@@ -49,12 +49,12 @@
     }
   ],
   "mw": [
-     {
+    {
       "name": "Rokit1",
       "url": "http://streaming04.liveboxstream.uk:8077/stream",
       "dialFreq": 1800.0
     },
-     {
+    {
       "name": "Rokit2",
       "url": "http://streaming05.liveboxstream.uk:8009/stream",
       "dialFreq": 1600.0
@@ -84,11 +84,12 @@
       "name": "Glen Miller",
       "url": "http://streaming.exclusive.radio/er/glennmiller/icecast.audio",
       "dialFreq": 600.0
-    }
+    },
     {
       "name": "BBC WS",
       "url": "http://stream.live.vc.bbcmedia.co.uk/bbc_world_service",
       "dialFreq": 500.0
     }
   ]
+}
 
