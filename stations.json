@@ -75,14 +75,10 @@
       "fallbackUrl": "http://media-ice.musicradio.com/ClassicFM",
       "dialFreq": 1300.0
     },
-   
-    
     {
       "name": "Glen Miller",
       "url": "http://streaming.exclusive.radio/er/glennmiller/icecast.audio",
       "dialFreq": 750.0
-    },
-    
+    }
   ]
 }
-
