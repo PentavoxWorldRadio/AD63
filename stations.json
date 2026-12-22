@@ -85,5 +85,10 @@
       "url": "http://streaming.exclusive.radio/er/glennmiller/icecast.audio",
       "dialFreq": 600.0
     }
+    {
+      "name": "BBC WS",
+      "url": "http://stream.live.vc.bbcmedia.co.uk/bbc_world_service",
+      "dialFreq": 500.0
+    }
   ]
 }
