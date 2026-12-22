@@ -73,18 +73,18 @@
       "name": "ClassicFM",
       "url": "https://media-ssl.musicradio.com/ClassicFM",
       "fallbackUrl": "http://media-ice.musicradio.com/ClassicFM",
-      "dialFreq": 1300.0
+      "dialFreq": 1380.0
     },
     {
       "name": "Malvern Radio",
       "url": "http://65.21.202.84:8715/stream",
-      "dialFreq": 1100.0
+      "dialFreq": 1190.0
     },
     
     {
       "name": "Glen Miller",
       "url": "http://streaming.exclusive.radio/er/glennmiller/icecast.audio",
-      "dialFreq": 900.0
+      "dialFreq": 980.0
     },
     {
       "name": "BBC WS",
