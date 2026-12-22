@@ -70,16 +70,17 @@
       "dialFreq": 1430.0
     },
     {
+      "name": "ClassicFM",
+      "url": "https://media-ssl.musicradio.com/ClassicFM",
+      "fallbackUrl": "http://media-ice.musicradio.com/ClassicFM",
+      "dialFreq": 1200.0
+    },
+    {
       "name": "Malvern Radio",
       "url": "http://65.21.202.84:8715/stream",
       "dialFreq": 1000.0
     },
-    {
-      "name": "ClassicFM",
-      "url": "https://media-ssl.musicradio.com/ClassicFM",
-      "fallbackUrl": "http://media-ice.musicradio.com/ClassicFM",
-      "dialFreq": 800.0
-    },
+    
     {
       "name": "Glen Miller",
       "url": "http://streaming.exclusive.radio/er/glennmiller/icecast.audio",
