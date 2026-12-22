@@ -57,12 +57,12 @@
     {
       "name": "Rokit2",
       "url": "http://streaming05.liveboxstream.uk:8009/stream",
-      "dialFreq": 1700.0
+      "dialFreq": 1750.0
     },
     {
       "name": "Rokit3",
       "url": "http://streaming06.liveboxstream.uk:8150/stream",
-      "dialFreq": 1500.0
+      "dialFreq": 1600.0
     },
     {
       "name": "ClassicFM",
