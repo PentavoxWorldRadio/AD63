@@ -75,6 +75,11 @@
       "fallbackUrl": "http://media-ice.musicradio.com/ClassicFM",
       "dialFreq": 1220.0
     },
+     {
+      "name": "LBC News",
+      "url": "http://media-ice.musicradio.com/LBC1152",
+      "dialFreq": 1000.0
+    },
     {
       "name": "Glen Miller",
       "url": "http://streaming.exclusive.radio/er/glennmiller/icecast.audio",
