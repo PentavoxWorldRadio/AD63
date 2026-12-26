@@ -5,32 +5,32 @@
     {
       "name": "Britcom",
       "url": "http://65.21.202.84:8200/stream",
-      "dialFreq": 106.0
+      "dialFreq": 105.0
     },
     {
       "name": "LBC",
       "url": "http://icecast.thisisdax.com/LBCUKMP3",
-      "dialFreq": 105.8
+      "dialFreq": 104.8
     },
     {
       "name": "Christmas Songs",
       "url": "http://media-ice.musicradio.com/SmoothXmas.m3u",
-      "dialFreq": 103.9
+      "dialFreq": 102.9
     },
     {
       "name": "Gold Radio",
       "url": "http://media-ice.musicradio.com/GoldMP3.m3u",
-      "dialFreq": 101.5
+      "dialFreq": 100.0
     },
     {
       "name": "Queen Radio",
       "url": "http://streams.radiobob.de/bob-queen/mp3-192/streams",
-      "dialFreq": 100.0
+      "dialFreq": 98.0
     },
     {
       "name": "Sky News",
       "url": "http://video.news.sky.com/snr/news/snrnews.mp3",
-      "dialFreq": 96.9
+      "dialFreq": 96.0
     },
     {
       "name": "BBC World Service",
