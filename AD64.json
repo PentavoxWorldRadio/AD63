@@ -1,11 +1,11 @@
 {
   "version": "AD63F",
-  "lock_window": 100,
+  "lock_window": 95.0,
   "fm": [
     {
       "name": "Britcom",
       "url": "http://65.21.202.84:8200/stream",
-      "dialFreq": 105.0
+      "dialFreq": 106.0
     },
     {
       "name": "LBC",
