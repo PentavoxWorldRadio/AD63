@@ -1,6 +1,6 @@
 {
   "version": "AD63F",
-  "lock_window": 90,
+  "lock_window": 100,
   "fm": [
     {
       "name": "Britcom",
@@ -30,7 +30,7 @@
     {
       "name": "Sky News",
       "url": "http://video.news.sky.com/snr/news/snrnews.mp3",
-      "dialFreq": 96.0
+      "dialFreq": 96.5
     },
     {
       "name": "BBC World Service",
