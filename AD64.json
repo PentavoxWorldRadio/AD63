@@ -1,0 +1,89 @@
+{
+  "version": "AD63F",
+  "lock_window": 90,
+  "fm": [
+    {
+      "name": "Britcom",
+      "url": "http://65.21.202.84:8200/stream",
+      "dialFreq": 106.0
+    },
+    {
+      "name": "LBC",
+      "url": "http://icecast.thisisdax.com/LBCUKMP3",
+      "dialFreq": 105.8
+    },
+    {
+      "name": "Christmas Songs",
+      "url": "http://media-ice.musicradio.com/SmoothXmas.m3u",
+      "dialFreq": 103.9
+    },
+    {
+      "name": "Gold Radio",
+      "url": "http://media-ice.musicradio.com/GoldMP3.m3u",
+      "dialFreq": 101.5
+    },
+    {
+      "name": "Queen Radio",
+      "url": "http://streams.radiobob.de/bob-queen/mp3-192/streams",
+      "dialFreq": 100.0
+    },
+    {
+      "name": "Sky News",
+      "url": "http://video.news.sky.com/snr/news/snrnews.mp3",
+      "dialFreq": 96.9
+    },
+    {
+      "name": "BBC World Service",
+      "url": "http://stream.live.vc.bbcmedia.co.uk/bbc_world_service",
+      "dialFreq": 94.6
+    },
+    {
+      "name": "GB News",
+      "url": "http://listen-gbnews.sharp-stream.com/gbnews.mp3",
+      "dialFreq": 92
+    },
+    {
+      "name": "TalkSport",
+      "url": "http://talk.live.stream.broadcasting.news/stream-mp3",
+      "dialFreq": 90.3
+    }
+  ],
+  "mw": [
+    {
+      "name": "Rokit1",
+      "url": "http://streaming04.liveboxstream.uk:8077/stream",
+      "dialFreq": 1900.0
+    },
+    {
+      "name": "Rokit2",
+      "url": "http://streaming05.liveboxstream.uk:8009/stream",
+      "dialFreq": 1750.0
+    },
+    {
+      "name": "Rokit3",
+      "url": "http://streaming06.liveboxstream.uk:8150/stream",
+      "dialFreq": 1600.0
+    },
+    {
+      "name": "1940s Radio",
+      "url": "http://65.21.202.84:8693/stream",
+      "dialFreq": 1380.0
+    },
+    {
+      "name": "ClassicFM",
+      "url": "https://media-ssl.musicradio.com/ClassicFM",
+      "fallbackUrl": "http://media-ice.musicradio.com/ClassicFM",
+      "dialFreq": 1220.0
+    },
+     {
+      "name": "LBC News",
+      "url": "http://media-ice.musicradio.com/LBC1152",
+      "dialFreq": 1000.0
+    },
+    {
+      "name": "Glen Miller",
+      "url": "http://streaming.exclusive.radio/er/glennmiller/icecast.audio",
+      "dialFreq": 750.0
+    }
+  ]
+}
