@@ -1,0 +1,19 @@
+{
+  "stations": [
+    { "name": "RoKit 1",     "url": "http://streaming04.liveboxstream.uk:8077/stream" },
+    { "name": "RoKit 2",     "url": "http://streaming05.liveboxstream.uk:8009/stream" },
+    { "name": "RoKit 3",     "url": "http://streaming06.liveboxstream.uk:8150/stream" },
+    { "name": "BritCom 1",   "url": "http://65.21.202.84:8175/stream" },
+    { "name": "BritCom 2",   "url": "http://65.21.202.84:8022/stream" },
+    { "name": "BritCom 3",   "url": "http://65.21.202.84:8200/stream" },
+    { "name": "Capital FM",  "url": "http://ice-sov.musicradio.com/CapitalMP3" },
+    { "name": "LBC",         "url": "http://media-ice.musicradio.com/LBCUKMP3Low" },
+    { "name": "Heart",       "url": "http://icecast.thisisdax.com/HeartTeessideMP3.m3u" },
+    { "name": "Classic FM",  "url": "http://icecast.thisisdax.com/ClassicFMMP3" },
+    { "name": "Talk Radio",  "url": "http://www.radiofeeds.net/playlists/wgtalkradio.m3u" },
+    { "name": "Queen",       "url": "http://streams.radiobob.de/bob-queen/mp3-192/streams" },
+    { "name": "Oldies",      "url": "http://mp3channels.webradio.antenne.de:80/oldies-but-goldies" },
+    { "name": "BBC WS",      "url": "http://stream.live.vc.bbcmedia.co.uk/bbc_world_service" },
+    { "name": "Times Radio", "url": "http://timesradio.wireless.radio/stream?ref=rf" }
+  ]
+}
