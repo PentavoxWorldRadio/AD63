@@ -15,7 +15,8 @@
     { "name": "Oldies",      "url": "http://mp3channels.webradio.antenne.de:80/oldies-but-goldies" },
     { "name": "BBC WS",      "url": "http://stream.live.vc.bbcmedia.co.uk/bbc_world_service" },
     { "name": "Times Radio", "url": "http://timesradio.wireless.radio/stream?ref=rf" },
-    { "name": "Glenn Miller", "url": " http://streaming.exclusive.radio/er/glennmiller/icecast.audio" }
+    { "name": "Glenn Miller", "url": "http://streaming.exclusive.radio/er/glennmiller/icecast.audio" },
+    { "name": "1940s Radio", "url": "http://65.21.202.84:8693/stream" }
    
   ]
 }
