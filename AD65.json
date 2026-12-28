@@ -9,6 +9,7 @@
     { "name": "Capital FM",  "url": "http://ice-sov.musicradio.com/CapitalMP3" },
     { "name": "LBC",         "url": "http://media-ice.musicradio.com/LBCUKMP3Low" },
     { "name": "Heart",       "url": "http://icecast.thisisdax.com/HeartTeessideMP3.m3u" },
+     { "name": "Rte Ireland","url": "http://icecast2.rte.ie/radio1" },
     { "name": "Classic FM",  "url": "http://icecast.thisisdax.com/ClassicFMMP3" },
     { "name": "Talk Radio",  "url": "http://talk.live.stream.broadcasting.news/stream-mp3" },
      { "name": "TalkSPORT",  "url": "https://radio.talksport.com/stream" },
