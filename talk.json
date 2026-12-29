@@ -1,4 +1,4 @@
-[
+"stations": [
   { "name": "LBC", "url": "http://media-ice.musicradio.com/LBCUKMP3" },
   { "name": "KQED San Francisco", "url": "http://streams.kqed.org/kqedradio" },
   { "name": "talkRADIO", "url": "https://talk.live.stream.broadcasting.news/stream-mp3" },
