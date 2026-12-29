@@ -2,8 +2,8 @@
   "stations": [
     { "name": "LBC", "url": "http://media-ice.musicradio.com/LBCUKMP3" },
     { "name": "KQED San Francisco", "url": "http://streams.kqed.org/kqedradio" },
-    { "name": "talkRADIO", "url": "https://talk.live.stream.broadcasting.news/stream-mp3" },
-    { "name": "Times Radio", "url": "https://times.live.stream.broadcasting.news/stream" },
+    { "name": "talkRADIO", "url": "http://talk.live.stream.broadcasting.news/stream-mp3" },
+    { "name": "Times Radio", "url": "http://times.live.stream.broadcasting.news/stream" },
     { "name": "GB News", "url": "http://listen-gbnews.sharp-stream.com/gbnews.aac" },
     { "name": "talkSPORT", "url": "https://radio.talksport.com/stream" },
     { "name": "NPR News", "url": "http://npr-ice.streamguys1.com/live.mp3" },
