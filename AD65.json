@@ -1,4 +1,4 @@
-"stations": [
+{"stations": [
   { "name": "LBC", "url": "http://media-ice.musicradio.com/LBCUKMP3" },
   { "name": "KQED San Francisco", "url": "http://streams.kqed.org/kqedradio" },
   { "name": "talkRADIO", "url": "https://talk.live.stream.broadcasting.news/stream-mp3" },
@@ -33,3 +33,4 @@
   { "name": "WBHM Alabama", "url": "http://audio.wbhm.org:8000/live.mp3" },
   { "name": "KMST Missouri", "url": "http://kmst-live.mst.edu/kmst.mp3" }
 ]
+}
