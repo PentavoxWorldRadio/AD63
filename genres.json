@@ -23,7 +23,7 @@
     { "name": "KQED", "url": "http://streams.kqed.org/kqedradio" }
   ],
   "comedy": [
-    { "name": "Laugh Network", "url": "http://boxradio-edge-09.streamafrica.net/laugh },
+    { "name": "Laugh Network", "url": "http://boxradio-edge-09.streamafrica.net/laugh" },
     { "name": "Fubar Radio", "url": "http://direct.sharp-stream.com/fubar_1.mp3" },
     { "name": "LWR Radio", "url": "http://lwrcomedy-zaklwr10.radioca.st/autodj" },
     { "name": "Dwarf Radio", "url": "http://stream.zeno.fm/pc9ejigchtqvv" }
