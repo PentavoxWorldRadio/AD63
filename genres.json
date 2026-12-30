@@ -23,15 +23,19 @@
     { "name": "KQED", "url": "http://streams.kqed.org/kqedradio" }
   ],
   "comedy": [
-    { "name": "BritCom 1", "url": "http://65.21.202.84:8175/stream" },
-    { "name": "BritCom 2", "url": "http://65.21.202.84:8022/stream" },
-    { "name": "BritCom 3", "url": "http://65.21.202.84:8200/stream" },
-    { "name": "BritCom 4", "url": "http://65.21.202.84:8618/stream" }
+    { "name": "Laugh Network", "url": "http://boxradio-edge-09.streamafrica.net/laugh },
+    { "name": "Fubar Radio", "url": "http://direct.sharp-stream.com/fubar_1.mp3" },
+    { "name": "LWR Radio", "url": "http://lwrcomedy-zaklwr10.radioca.st/autodj" },
+    { "name": "Dwarf Radio", "url": "http://stream.zeno.fm/pc9ejigchtqvv" }
   ],
   "vintage": [
     { "name": "RoKit 1", "url": "http://streaming04.liveboxstream.uk:8077/stream" },
     { "name": "RoKit 2", "url": "http://streaming05.liveboxstream.uk:8009/stream" },
     { "name": "RoKit 3", "url": "http://streaming06.liveboxstream.uk:8150/stream" },
+   { "name": "BritCom 1", "url": "http://65.21.202.84:8175/stream" },
+    { "name": "BritCom 2", "url": "http://65.21.202.84:8022/stream" },
+    { "name": "BritCom 3", "url": "http://65.21.202.84:8200/stream" },
+    { "name": "BritCom 4", "url": "http://65.21.202.84:8618/stream" },
     { "name": "1940s Radio", "url": "http://65.21.202.84:8693/stream" },
     { "name": "Glenn Miller", "url": "http://streaming.exclusive.radio/er/glennmiller/icecast.audio" }
   ]
