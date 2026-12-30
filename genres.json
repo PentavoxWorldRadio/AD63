@@ -14,7 +14,7 @@
     { "name": "Times Radio", "url": "http://times.live.stream.broadcasting.news/stream" },
     { "name": "GB News", "url": "http://listen-gbnews.sharp-stream.com/gbnews.mp3" },
     { "name": "Sky News", "url": "http://video.news.sky.com/snr/news/snrnews.mp3" },
-    { "name": "BBC World Service", "url": "http://stream.live.vc.bbcmedia.co.uk/bbc_world_service" },
+    { "name": "BBC WS", "url": "http://stream.live.vc.bbcmedia.co.uk/bbc_world_service" },
     { "name": "talkSPORT", "url": "https://radio.talksport.com/stream" },
     { "name": "RTE Radio 1", "url": "http://icecast2.rte.ie/radio1" },
     { "name": "WG Talk Radio", "url": "http://www.radiofeeds.net/playlists/wgtalkradio.m3u" },
