@@ -1,0 +1,38 @@
+{
+  "music": [
+    { "name": "Heart Teesside", "url": "http://ice-sov.musicradio.com/HeartTeesside" },
+    { "name": "Capital FM", "url": "http://ice-sov.musicradio.com/CapitalTeesside" },
+    { "name": "Nation 80s", "url": "http://listen-nation.sharp-stream.com/nationradio80s.mp3" },
+    { "name": "Queen Radio", "url": "http://streams.radiobob.de/bob-queen/mp3-192/streams" },
+    { "name": "Smooth Chill", "url": "http://media-ice.musicradio.com/SmoothChill" },
+    { "name": "Classic FM", "url": "http://media-ice.musicradio.com/ClassicFM" },
+    { "name": "Oldies", "url": "http://mp3channels.webradio.antenne.de:80/oldies-but-goldies" }
+  ],
+  "talk": [
+    { "name": "LBC", "url": "http://media-ice.musicradio.com/LBCUKMP3Low" },
+    { "name": "Talk Radio", "url": "http://talk.live.stream.broadcasting.news/stream-mp3" },
+    { "name": "Times Radio", "url": "http://times.live.stream.broadcasting.news/stream" },
+    { "name": "GB News", "url": "http://listen-gbnews.sharp-stream.com/gbnews.mp3" },
+    { "name": "Sky News", "url": "http://video.news.sky.com/snr/news/snrnews.mp3" },
+    { "name": "BBC World Service", "url": "http://stream.live.vc.bbcmedia.co.uk/bbc_world_service" },
+    { "name": "talkSPORT", "url": "https://radio.talksport.com/stream" },
+    { "name": "RTE Radio 1", "url": "http://icecast2.rte.ie/radio1" },
+    { "name": "WG Talk Radio", "url": "http://www.radiofeeds.net/playlists/wgtalkradio.m3u" },
+    { "name": "NPR News", "url": "http://npr-ice.streamguys1.com/live.mp3" },
+    { "name": "WNYC 93.9", "url": "http://fm939.wnyc.org/wnycfm.aac" },
+    { "name": "KQED", "url": "http://streams.kqed.org/kqedradio" }
+  ],
+  "comedy": [
+    { "name": "BritCom 1", "url": "http://65.21.202.84:8175/stream" },
+    { "name": "BritCom 2", "url": "http://65.21.202.84:8022/stream" },
+    { "name": "BritCom 3", "url": "http://65.21.202.84:8200/stream" },
+    { "name": "BritCom 4", "url": "http://65.21.202.84:8618/stream" }
+  ],
+  "vintage": [
+    { "name": "RoKit 1", "url": "http://streaming04.liveboxstream.uk:8077/stream" },
+    { "name": "RoKit 2", "url": "http://streaming05.liveboxstream.uk:8009/stream" },
+    { "name": "RoKit 3", "url": "http://streaming06.liveboxstream.uk:8150/stream" },
+    { "name": "1940s Radio", "url": "http://65.21.202.84:8693/stream" },
+    { "name": "Glenn Miller", "url": "http://streaming.exclusive.radio/er/glennmiller/icecast.audio" }
+  ]
+}
