@@ -37,6 +37,7 @@
     { "name": "BritCom 3", "url": "http://65.21.202.84:8200/stream" },
     { "name": "BritCom 4", "url": "http://65.21.202.84:8618/stream" },
     { "name": "1940s Radio", "url": "http://65.21.202.84:8693/stream" },
+    { "name": "OldTime Radio", "url": "http://amoriginal.radioca.st:8462/stream" },
     { "name": "Glenn Miller", "url": "http://streaming.exclusive.radio/er/glennmiller/icecast.audio" }
   ]
 }
