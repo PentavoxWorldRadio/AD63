@@ -81,6 +81,11 @@
       "dialFreq": 1000.0
     },
     {
+      "name": "RTe",
+      "url": "http://icecast2.rte.ie/radio1",
+      "dialFreq": 875.0
+    },
+    {
       "name": "Glen Miller",
       "url": "http://streaming.exclusive.radio/er/glennmiller/icecast.audio",
       "dialFreq": 750.0
